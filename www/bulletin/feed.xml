@@ -15,6 +15,26 @@
   <itunes:category text="News"/>
   <itunes:owner><itunes:name>Rajasthani Kutumb of Victoria Inc.</itunes:name><itunes:email>secretary@rajkov.org</itunes:email></itunes:owner>
   <item>
+    <title>Weekly Rajasthan Bulletin — 29 November 2026 (Rajasthani)</title>
+    <link>https://rajkov.org/bulletin/2026-11-29</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-11-29-raj</guid>
+    <pubDate>Sun, 29 Nov 2026 17:00:00 +1100</pubDate>
+    <description>खम्मा घणी सा, राम राम सा। RAJKOV रो साप्ताहिक राजस्थान बुलेटिन, उनतीस नवंबर दो हजार छब्बीस रै हफ्ते रो। पुष्कर मेळै सूं एक मजेदार बात। दो फुट ऊंची भैंस पिंकी, एक करोड़ रै भाव सूं चर्चा में है। छोटी सी जान, बडी शान। एक कलाकार राजस्थानी लोक संगीत में बीटबॉक्सिंग मिलाई है। धोरां री धुन अर नुंवो ठाठ, छोरां नै घणो भावैला। कैबिनेट जयपुर मेट्रो फेज दो खातर तेरह हजार सैंतीस करोड़ रुपया मंजूर करया है। शहर …</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-29-raj.mp3" length="1346971" type="audio/mpeg"/>
+    <itunes:duration>168</itunes:duration>
+  </item>
+  <item>
+    <title>Weekly Rajasthan Bulletin — 29 November 2026 (English)</title>
+    <link>https://rajkov.org/bulletin/2026-11-29</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-11-29-en</guid>
+    <pubDate>Sun, 29 Nov 2026 17:00:00 +1100</pubDate>
+    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, for the week of Sunday the twenty-ninth of November, twenty twenty-six.
+
+Pushkar Fair has ended on a dazzling note! One visitor turned heads: Pinky, a buffalo just two feet tall, with a one crore rupee price tag. Small buffalo, big buzz. Also, a musician has mixed Rajasthani folk with beatboxing. Folk meets beat drop! Pla…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-29-en.mp3" length="1303765" type="audio/mpeg"/>
+    <itunes:duration>163</itunes:duration>
+  </item>
+  <item>
     <title>Weekly Rajasthan Bulletin — 22 November 2026 (Rajasthani)</title>
     <link>https://rajkov.org/bulletin/2026-11-22</link>
     <guid isPermaLink="false">rajkov-bulletin-2026-11-22-raj</guid>
@@ -99,30 +119,6 @@ Now, the news. NBCC has won the projec…</description>
     <description>Khamma Ghani! Ram Ram sa! Welcome to the Weekly Rajasthan Bulletin from RAJKOV — Sunday, first of November, twenty twenty-six. What a Diwali weekend for our kutumb! Yesterday at Federation Square, RAJKOV presented a traditional Rajasthani couple dance and a safa tying workshop — the crowd loved every moment. Heartfelt thanks to every volunteer and performer. And today, the RAJKOV Youth Band perfor…</description>
     <enclosure url="https://rajkov.org/bulletin/audio/2026-11-01-en.mp3" length="1312981" type="audio/mpeg"/>
     <itunes:duration>164</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 25 October 2026 (Rajasthani)</title>
-    <link>https://rajkov.org/bulletin/2026-10-25</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-10-25-raj</guid>
-    <pubDate>Sun, 25 Oct 2026 17:00:00 +1100</pubDate>
-    <description>खम्मा घणी सा। राम राम सा। RAJKOV रे साप्ताहिक राजस्थान बुलेटिन में आप सगळां नै घणो स्वागत छै। आज छै रविवार, पच्चीस अक्टूबर दो हजार छब्बीस।
-
-कल वेरिबी में RAJKOV रो दीवाळी जश्न मनायो गयो। पधारया सगळां मेहमानां, वॉलंटियरां अर स्पॉन्सरां रो घणो आभार।
-
-शनिवार इकत्तीस अक्टूबर नै मेलबर्न रे फेडरेशन स्क्वेयर में Celebrate India रो दीवाळी फेस्टिवल मनसी, साढे ग्यारा सूं रात दस बजे तांई। RAJKOV राजस्थानी जो…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-10-25-raj.mp3" length="1490969" type="audio/mpeg"/>
-    <itunes:duration>186</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 25 October 2026 (English)</title>
-    <link>https://rajkov.org/bulletin/2026-10-25</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-10-25-en</guid>
-    <pubDate>Sun, 25 Oct 2026 17:00:00 +1100</pubDate>
-    <description>Khamma Ghani! Ram Ram sa! This is the Weekly Rajasthan Bulletin from RAJKOV — Sunday, twenty-fifth of October, twenty twenty-six.
-
-Next Saturday the thirty-first, RAJKOV takes the stage at the Victorian Festival of Diwali at Federation Square, presented by Celebrate India — free, from eleven-thirty in the morning to ten at night. We present a traditional Rajasthani couple dance and a safa turban-t…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-10-25-en.mp3" length="1277459" type="audio/mpeg"/>
-    <itunes:duration>160</itunes:duration>
   </item>
 </channel>
 </rss>
