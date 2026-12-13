@@ -15,6 +15,26 @@
   <itunes:category text="News"/>
   <itunes:owner><itunes:name>Rajasthani Kutumb of Victoria Inc.</itunes:name><itunes:email>secretary@rajkov.org</itunes:email></itunes:owner>
   <item>
+    <title>Weekly Rajasthan Bulletin — 13 December 2026 (Rajasthani)</title>
+    <link>https://rajkov.org/bulletin/2026-12-13</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-13-raj</guid>
+    <pubDate>Sun, 13 Dec 2026 17:00:00 +1100</pubDate>
+    <description>खम्मा घणी सा, राम राम सा। राजकोव रो साप्ताहिक राजस्थान बुलेटिन, रविवार तेरह दिसंबर दो हजार छब्बीस रै हफ्ते री। जयगढ़ हेरिटेज फेस्टिवल में भारत, फ्रांस अर यूक्रेन रा कलाकार प्रस्तुति देवैला। आपणी संस्कृति रो रंग परदेसी कलाकारां साथै भी जमैला। श्री सीमेंट तीन बरसां में राजस्थान में दस हजार करोड़ रुपया लगावैला। वेदांता भी हिंदुस्तान जिंक रै विस्तार खातर अस्सी हजार करोड़ रुपया लगावैला। राजस्थान माथै भ…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-13-raj.mp3" length="1405147" type="audio/mpeg"/>
+    <itunes:duration>176</itunes:duration>
+  </item>
+  <item>
+    <title>Weekly Rajasthan Bulletin — 13 December 2026 (English)</title>
+    <link>https://rajkov.org/bulletin/2026-12-13</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-13-en</guid>
+    <pubDate>Sun, 13 Dec 2026 17:00:00 +1100</pubDate>
+    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, for the week of Sunday the thirteenth of December, twenty twenty-six.
+
+Culture first! The Jaigarh Heritage Festival is coming, with artists from India, France and Ukraine on stage. Rajasthan, meet the world! Sawai Madhopur plans a twenty crore rupee leopard safari to boost tourism. And NDTV Food loves a Rajasthani feast w…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-13-en.mp3" length="1365973" type="audio/mpeg"/>
+    <itunes:duration>171</itunes:duration>
+  </item>
+  <item>
     <title>Weekly Rajasthan Bulletin — 6 December 2026 (Rajasthani)</title>
     <link>https://rajkov.org/bulletin/2026-12-06</link>
     <guid isPermaLink="false">rajkov-bulletin-2026-12-06-raj</guid>
@@ -95,32 +115,6 @@ Pushkar is still the star! Foreign visitors are embracing Rajasthan&#x27;s cultu
 Pushkar is buzzing! Day three of the cattle fair saw camels and horses arriving steadily, and tourists are flocking in. Jaipur is glowing too, with a post-Diwali surge at Amer Fort and Hawa Mahal. And Rajasthan has welcomed one point six four million European tourists …</description>
     <enclosure url="https://rajkov.org/bulletin/audio/2026-11-15-en.mp3" length="1301845" type="audio/mpeg"/>
     <itunes:duration>163</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 10 November 2026 (Rajasthani)</title>
-    <link>https://rajkov.org/bulletin/2026-11-10</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-10-raj</guid>
-    <pubDate>Tue, 10 Nov 2026 17:00:00 +1100</pubDate>
-    <description>खम्मा घणी सा। राम राम सा। RAJKOV रो साप्ताहिक राजस्थान बुलेटिन में थांनै घणो-घणो स्वागत। आज छै मंगळवार, दस नवम्बर दो हजार छब्बीस।
-
-दीपावली का राम राम सा। रविवार नै आपां सगळां लक्ष्मी पूजा करी अर दिवला जगाया। RAJKOV कुटुम्ब रे हर परिवार नै दीपावली री घणी-घणी शुभकामनावां। थांरै घर में उजाळो, सेहत, मिठास अर बरकत सदा बणी रैवै।
-
-अबै खबरां। हल्दीघाटी में दुनिया री सबसूं बड़ी महाराणा प्रताप री मूरत बणैला…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-10-raj.mp3" length="1547037" type="audio/mpeg"/>
-    <itunes:duration>193</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 10 November 2026 (English)</title>
-    <link>https://rajkov.org/bulletin/2026-11-10</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-10-en</guid>
-    <pubDate>Tue, 10 Nov 2026 17:00:00 +1100</pubDate>
-    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, Tuesday the tenth of November, twenty twenty-six.
-
-Happy Deepawali! Lakshmi Puja was on Sunday, and the diyas are still glowing. To every family in the RAJKOV kutumb, here in Melbourne and back home in Rajasthan, may this Deepawali bring light, good health, happiness and prosperity.
-
-Now, the news. NBCC has won the projec…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-10-en.mp3" length="1473687" type="audio/mpeg"/>
-    <itunes:duration>184</itunes:duration>
   </item>
 </channel>
 </rss>
