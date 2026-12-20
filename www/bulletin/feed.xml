@@ -15,6 +15,26 @@
   <itunes:category text="News"/>
   <itunes:owner><itunes:name>Rajasthani Kutumb of Victoria Inc.</itunes:name><itunes:email>secretary@rajkov.org</itunes:email></itunes:owner>
   <item>
+    <title>Weekly Rajasthan Bulletin — 20 December 2026 (Rajasthani)</title>
+    <link>https://rajkov.org/bulletin/2026-12-20</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-20-raj</guid>
+    <pubDate>Sun, 20 Dec 2026 17:00:00 +1100</pubDate>
+    <description>खम्मा घणी सा, राम राम सा। RAJKOV रो साप्ताहिक राजस्थान बुलेटिन, बीस दिसंबर दो हजार छब्बीस रै हफ्ते री। पैली संस्कृति री बात। जयगढ़ हेरिटेज फेस्टिवल रो तीजो संस्करण शुरू होयग्यो सा। परंपरा रो रंग घणो जमै है। बाकू में भारतीय दूतावास राजस्थान दिवस मनायो। रंग, ताल अर स्वाद सात समंदर पार पूग्या। रेड फोर्ट माथै सोफिया तैलेट राजस्थान री बैठक नै नूंवै ढंग सूं सजाई। पुराणी बैठक, नूंवी शान! धंधै री खबर, स्ट…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-20-raj.mp3" length="1314331" type="audio/mpeg"/>
+    <itunes:duration>164</itunes:duration>
+  </item>
+  <item>
+    <title>Weekly Rajasthan Bulletin — 20 December 2026 (English)</title>
+    <link>https://rajkov.org/bulletin/2026-12-20</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-20-en</guid>
+    <pubDate>Sun, 20 Dec 2026 17:00:00 +1100</pubDate>
+    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, for the week of Sunday the twentieth of December, twenty twenty-six.
+
+Culture first! Baku went Rajasthani this week, as the Indian Embassy celebrated Rajasthan Diwas with colours, rhythms and flavours. Azerbaijan, meet Rajasthan! Back home, the Jaigarh Heritage Festival has kicked off its third edition. In Delhi, Sophia T…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-20-en.mp3" length="1323157" type="audio/mpeg"/>
+    <itunes:duration>165</itunes:duration>
+  </item>
+  <item>
     <title>Weekly Rajasthan Bulletin — 13 December 2026 (Rajasthani)</title>
     <link>https://rajkov.org/bulletin/2026-12-13</link>
     <guid isPermaLink="false">rajkov-bulletin-2026-12-13-raj</guid>
@@ -95,26 +115,6 @@ Pushkar Fair has ended on a dazzling note! One visitor turned heads: Pinky, a bu
 Pushkar is still the star! Foreign visitors are embracing Rajasthan&#x27;s culture at the fair, and a champagne-coloured horse, reportedly worth thirty crore rupees, stole the show. Tough competition for the camels! In Jaipur, a new gallery of Rajasthan&#x27;…</description>
     <enclosure url="https://rajkov.org/bulletin/audio/2026-11-22-en.mp3" length="1367509" type="audio/mpeg"/>
     <itunes:duration>171</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 15 November 2026 (Rajasthani)</title>
-    <link>https://rajkov.org/bulletin/2026-11-15</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-15-raj</guid>
-    <pubDate>Sun, 15 Nov 2026 17:00:00 +1100</pubDate>
-    <description>खम्मा घणी सा, राम राम सा। RAJKOV रो साप्ताहिक राजस्थान बुलेटिन, रविवार पंद्रह नवंबर दो हजार छब्बीस। पुष्कर मेळै में रौनक छाई है सा। ऊंट अर घोड़ा रोज आ रह्या है अर सैलानी भी घणा पूग रह्या है। राजस्थान में च्यार बरसां में सोळा लाख चालीस हजार यूरोपीय सैलानी आया। पक्को है, म्हारो राजस्थान सात समंदर पार तांई मशहूर है। भिवाड़ी में राज्य री पैली चिप पैकेजिंग सुविधा चालू हुई है। अबै राजस्थान भारत रै सेमीक…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-15-raj.mp3" length="1341979" type="audio/mpeg"/>
-    <itunes:duration>168</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 15 November 2026 (English)</title>
-    <link>https://rajkov.org/bulletin/2026-11-15</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-15-en</guid>
-    <pubDate>Sun, 15 Nov 2026 17:00:00 +1100</pubDate>
-    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, Sunday the fifteenth of November, twenty twenty-six.
-
-Pushkar is buzzing! Day three of the cattle fair saw camels and horses arriving steadily, and tourists are flocking in. Jaipur is glowing too, with a post-Diwali surge at Amer Fort and Hawa Mahal. And Rajasthan has welcomed one point six four million European tourists …</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-15-en.mp3" length="1301845" type="audio/mpeg"/>
-    <itunes:duration>163</itunes:duration>
   </item>
 </channel>
 </rss>
