@@ -15,6 +15,26 @@
   <itunes:category text="News"/>
   <itunes:owner><itunes:name>Rajasthani Kutumb of Victoria Inc.</itunes:name><itunes:email>secretary@rajkov.org</itunes:email></itunes:owner>
   <item>
+    <title>Weekly Rajasthan Bulletin — 27 December 2026 (Rajasthani)</title>
+    <link>https://rajkov.org/bulletin/2026-12-27</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-27-raj</guid>
+    <pubDate>Sun, 27 Dec 2026 17:00:00 +1100</pubDate>
+    <description>खम्मा घणी सा, राम राम सा। राजकोव रो साप्ताहिक राजस्थान बुलेटिन, रविवार सत्ताईस दिसंबर दो हजार छब्बीस रै हफ्ते री। नागौरी पान मेथी नै GI टैग मिल्यो सा। अबै मेथी रै स्वाद पर सरकारी मुहर भी लाग गी! माउंट आबू रो विंटर फेस्टिवल इण वीकेंड पाछो आयो है। ठंडी में मेळो, मजो दूणो। राजस्थान नै पर्यटन सारू एक दशमलव बाणू लाख करोड़ रुपया रा निवेश प्रस्ताव मिल्या है। चौंतीस हजार छह सौ नौकरियां रो लक्ष्य है। जोधपु…</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-27-raj.mp3" length="1322203" type="audio/mpeg"/>
+    <itunes:duration>165</itunes:duration>
+  </item>
+  <item>
+    <title>Weekly Rajasthan Bulletin — 27 December 2026 (English)</title>
+    <link>https://rajkov.org/bulletin/2026-12-27</link>
+    <guid isPermaLink="false">rajkov-bulletin-2026-12-27-en</guid>
+    <pubDate>Sun, 27 Dec 2026 17:00:00 +1100</pubDate>
+    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, for the week of Sunday the twenty-seventh of December, twenty twenty-six.
+
+Culture first! Nagauri Paan Methi has won a GI tag. A little leaf, a big honour! Mount Abu&#x27;s Winter Festival returns this weekend, and the Sawai Madhopur Festival is showcasing rural Rajasthani heritage. Nothing Before Coffee even gave Christmas a …</description>
+    <enclosure url="https://rajkov.org/bulletin/audio/2026-12-27-en.mp3" length="1399765" type="audio/mpeg"/>
+    <itunes:duration>175</itunes:duration>
+  </item>
+  <item>
     <title>Weekly Rajasthan Bulletin — 20 December 2026 (Rajasthani)</title>
     <link>https://rajkov.org/bulletin/2026-12-20</link>
     <guid isPermaLink="false">rajkov-bulletin-2026-12-20-raj</guid>
@@ -95,26 +115,6 @@ On investment, Honda has begun production of its ALPHA electric SUV at its Rajas
 Pushkar Fair has ended on a dazzling note! One visitor turned heads: Pinky, a buffalo just two feet tall, with a one crore rupee price tag. Small buffalo, big buzz. Also, a musician has mixed Rajasthani folk with beatboxing. Folk meets beat drop! Pla…</description>
     <enclosure url="https://rajkov.org/bulletin/audio/2026-11-29-en.mp3" length="1303765" type="audio/mpeg"/>
     <itunes:duration>163</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 22 November 2026 (Rajasthani)</title>
-    <link>https://rajkov.org/bulletin/2026-11-22</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-22-raj</guid>
-    <pubDate>Sun, 22 Nov 2026 17:00:00 +1100</pubDate>
-    <description>खम्मा घणी सा, राम राम सा। RAJKOV रो साप्ताहिक राजस्थान बुलेटिन, बाईस नवंबर दो हजार छब्बीस। पुष्कर मेळो जोरां माथै है सा। विदेसी सैलाणी राजस्थान री संस्कृति मांय रमग्या। शैम्पेन रंग रो घोड़ो तीस करोड़ रो बतायो जावै, मेळै रो हीरो बण्यो है। जयपुर मांय राजस्थान रै लोक वाद्यां री नूंवी गैलरी खुली है। आपांरी लोक धुनां रो खजानो अब एक ठिकाणै देखण नै मिलसी। जयपुर एयरपोर्ट रै नूंवै टर्मिनल री नींव धरीजी है।…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-22-raj.mp3" length="1389211" type="audio/mpeg"/>
-    <itunes:duration>174</itunes:duration>
-  </item>
-  <item>
-    <title>Weekly Rajasthan Bulletin — 22 November 2026 (English)</title>
-    <link>https://rajkov.org/bulletin/2026-11-22</link>
-    <guid isPermaLink="false">rajkov-bulletin-2026-11-22-en</guid>
-    <pubDate>Sun, 22 Nov 2026 17:00:00 +1100</pubDate>
-    <description>Khamma Ghani. Ram Ram sa. This is the Weekly Rajasthan Bulletin from RAJKOV, for the week of Sunday the twenty-second of November, twenty twenty-six.
-
-Pushkar is still the star! Foreign visitors are embracing Rajasthan&#x27;s culture at the fair, and a champagne-coloured horse, reportedly worth thirty crore rupees, stole the show. Tough competition for the camels! In Jaipur, a new gallery of Rajasthan&#x27;…</description>
-    <enclosure url="https://rajkov.org/bulletin/audio/2026-11-22-en.mp3" length="1367509" type="audio/mpeg"/>
-    <itunes:duration>171</itunes:duration>
   </item>
 </channel>
 </rss>
